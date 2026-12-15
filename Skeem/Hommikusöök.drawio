@@ -1,0 +1,161 @@
+<mxfile host="Electron">
+  <diagram name="Leht-1" id="CMNx97debOsb1Td5Iv5G">
+    <mxGraphModel dx="1715" dy="673" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n578b4JkZS9qyFbgn3PA-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=30;fontColor=light-dark(#1B1F24, #cfd3d7);" value="Hommikusöök 15dets" vertex="1">
+          <mxGeometry height="30" width="60" x="60" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-10" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="Algus" vertex="1">
+          <mxGeometry height="80" width="120" x="120" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-11" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-8" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="Avan kapi" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-13" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-9" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="Võtan kausi" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-15" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-12" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="panen kausi lauale" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-21" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-14" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="võtan kapist hommikuhelbd" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-22" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-19" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-19" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="kallan helbed kaussi" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-24" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-27" connectable="0" parent="n578b4JkZS9qyFbgn3PA-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="JA" vertex="1">
+          <mxGeometry relative="1" x="-0.22" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-26" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-28" connectable="0" parent="n578b4JkZS9qyFbgn3PA-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Ei" vertex="1">
+          <mxGeometry relative="1" x="-0.0733" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-20" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=light-dark(#E8C36A, #624300);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#FFF6E0, #211906);" value="Kas panen karbi kappi tagasi?" vertex="1">
+          <mxGeometry height="80" width="80" x="140" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-23" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="Võtan karbi ja panen kappi" vertex="1">
+          <mxGeometry height="60" width="120" x="290" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-30" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-25" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-29" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-25" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="avan külmkapi ja võtan piima" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-32" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-29" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="kallan piima kaussi" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-36" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-31" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-35" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-39" connectable="0" parent="n578b4JkZS9qyFbgn3PA-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="JA" vertex="1">
+          <mxGeometry relative="1" x="-0.22" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-38" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-31" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-37" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-41" connectable="0" parent="n578b4JkZS9qyFbgn3PA-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="EI" vertex="1">
+          <mxGeometry relative="1" x="-0.2733" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-31" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=light-dark(#E8C36A, #624300);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#FFF6E0, #211906);" value="Kas panen piima külmkappi tagasi" vertex="1">
+          <mxGeometry height="80" width="80" x="140" y="1380" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-35" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="Panen piima külmkappi" vertex="1">
+          <mxGeometry height="60" width="120" x="290" y="1390" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-43" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-37" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-42" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-37" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="Võtan sahtlist lusika" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-45" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-42" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-42" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="Söön helbed ära" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="1640" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-53" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-44" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-46" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-54" connectable="0" parent="n578b4JkZS9qyFbgn3PA-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="JA" vertex="1">
+          <mxGeometry relative="1" x="-0.145" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-59" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-44" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-56" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-44" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=light-dark(#E8C36A, #624300);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#FFF6E0, #211906);" value="Kas panen kausi pesumasinasse" vertex="1">
+          <mxGeometry height="80" width="80" x="140" y="1760" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-46" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="Avan pesumasina ja panen kausi sisse" vertex="1">
+          <mxGeometry height="60" width="120" x="290" y="1770" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-58" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-56" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-57" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-60" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-56" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="n578b4JkZS9qyFbgn3PA-57" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-61" connectable="0" parent="n578b4JkZS9qyFbgn3PA-60" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="JA" vertex="1">
+          <mxGeometry relative="1" x="-0.072" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-62" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-56" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="270" y="1044.800048828125" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-63" connectable="0" parent="n578b4JkZS9qyFbgn3PA-62" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Ei" vertex="1">
+          <mxGeometry relative="1" x="-0.9747" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-56" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=light-dark(#E8C36A, #624300);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#FFF6E0, #211906);" value="Kas asjad on ära pandud" vertex="1">
+          <mxGeometry height="80" width="80" x="140" y="1920" as="geometry" />
+        </mxCell>
+        <mxCell id="n578b4JkZS9qyFbgn3PA-57" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="Lõpp" vertex="1">
+          <mxGeometry height="80" width="120" x="120" y="2050" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
