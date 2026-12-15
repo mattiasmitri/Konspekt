@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Leht-1" id="CMNx97debOsb1Td5Iv5G">
-    <mxGraphModel dx="1715" dy="673" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2596" dy="1006" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -62,6 +62,14 @@
         <mxCell id="n578b4JkZS9qyFbgn3PA-20" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=light-dark(#E8C36A, #624300);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#FFF6E0, #211906);" value="Kas panen karbi kappi tagasi?" vertex="1">
           <mxGeometry height="80" width="80" x="140" y="1000" as="geometry" />
         </mxCell>
+        <mxCell id="7UiTIiQ6-OKowQ0itfxv-3" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-23" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;" target="n578b4JkZS9qyFbgn3PA-25">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="1040" />
+              <mxPoint x="430" y="1170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
         <mxCell id="n578b4JkZS9qyFbgn3PA-23" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="Võtan karbi ja panen kappi" vertex="1">
           <mxGeometry height="60" width="120" x="290" y="1010" as="geometry" />
         </mxCell>
@@ -96,6 +104,14 @@
         <mxCell id="n578b4JkZS9qyFbgn3PA-31" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=light-dark(#E8C36A, #624300);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#FFF6E0, #211906);" value="Kas panen piima külmkappi tagasi" vertex="1">
           <mxGeometry height="80" width="80" x="140" y="1380" as="geometry" />
         </mxCell>
+        <mxCell id="7UiTIiQ6-OKowQ0itfxv-4" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-35" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;" target="n578b4JkZS9qyFbgn3PA-37">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="1420" />
+              <mxPoint x="430" y="1550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
         <mxCell id="n578b4JkZS9qyFbgn3PA-35" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="Panen piima külmkappi" vertex="1">
           <mxGeometry height="60" width="120" x="290" y="1390" as="geometry" />
         </mxCell>
@@ -124,6 +140,14 @@
         </mxCell>
         <mxCell id="n578b4JkZS9qyFbgn3PA-44" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeColor=light-dark(#E8C36A, #624300);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#FFF6E0, #211906);" value="Kas panen kausi pesumasinasse" vertex="1">
           <mxGeometry height="80" width="80" x="140" y="1760" as="geometry" />
+        </mxCell>
+        <mxCell id="7UiTIiQ6-OKowQ0itfxv-5" edge="1" parent="1" source="n578b4JkZS9qyFbgn3PA-46" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;" target="n578b4JkZS9qyFbgn3PA-56">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="1800" />
+              <mxPoint x="430" y="1960" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="n578b4JkZS9qyFbgn3PA-46" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;whiteSpace=wrap;html=1;strokeColor=light-dark(#B9A6F0, #5e4e8d);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#F3EEFF, #201c2a);" value="Avan pesumasina ja panen kausi sisse" vertex="1">
           <mxGeometry height="60" width="120" x="290" y="1770" as="geometry" />
